@@ -1,0 +1,17 @@
+.bokun-tour-product form.cart,
+.bokun-tour-product .single_add_to_cart_button,
+.bokun-tour-product .add_to_cart_button,
+.bokun-tour-product .product_type_simple,
+.bokun-tour-product .product_type_variable,
+.bokun-tour-product .woocommerce-variation-add-to-cart,
+.bokun-tour-product .quantity {
+  display: none !important;
+}
+
+.bokun-tour-product .bokunWidget,
+.bokun-tour-product [data-bokun-widget],
+.bokun-tour-product iframe[src*="bokun"],
+.bokun-tour-product script[src*="bokun"] {
+  display: block;
+}
+
